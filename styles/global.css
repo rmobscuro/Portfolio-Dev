@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+:root {
+  --red-cor: #E3646E;
+  --purple-cor: #BB72E9;
+  --blue-cor: #3996DB;
+  --green-cor: #82BC4F;
+  --yellow-cor: #EABD5F;
+  --gray-100-cor: #E2E4E9;
+  --gray-200-cor: #C0C4CE;
+  --gray-300-cor: #878EA1;
+  --gray-400-cor: #292C34;
+  --gray-500-cor: #16181D;
+  --gray-600-cor: #0D0E11;
+
+  --font-asap: "Asap", sans-serif;
+  --font-incons: "Inconsolata", monospace;
+  --font-maven: "Maven Pro", sans-serif;
+  --h1: 700 56px/120% var(--font-asap);
+  --h2: 700 24px/120% var(--font-asap);
+  --h3: 700 16px/120% var(--font-asap);
+  --h4: 400 20px/120% var(--font-incons);
+  --txt-md: 400 16px/140% var(--font-maven);
+  --txt-sm: 400 14px/140% var(--font-maven);
+}
