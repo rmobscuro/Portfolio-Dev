@@ -1,5 +1,12 @@
 .grid {
   display: grid;
-  /* justify-content: center;
-  align-items: center; */
+}
+.flex-j-a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.flex-j {
+  display: flex;
+  justify-content: center;
 }
