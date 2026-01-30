@@ -1,39 +1,51 @@
-#mywork {
+#sec1 {
   padding: 72px 120px 144px 120px;
-  width: 1040px;
-  gap: 56px;
-  h4 {
-    margin-bottom: 8px;
+  justify-items: center;
+
+  #mywork {
+    width: 1040px;
+    gap: 56px;
+  
+    h4 {
+      margin-bottom: 8px;
+    }
+  
+    h2 {
+      margin-bottom: 56px;
+    }
+  
+    #work {
+      grid-template-columns: repeat(3, 1fr);
+      justify-content: center;
+      gap: 24px;
+      
+      .card {
+        padding: 12px 12px 17px;
+        width: 330px;
+        height: 280px;
+        background-color: var(--gray-400-cor);
+        border-radius: 12px;
+        text-align: start;
+      
+        img {
+          width: 306px;
+          height: 156px;
+          border-radius: 8px;
+        }
+      
+        h3 {
+          padding: 4px;
+          margin-top: 20px;
+        }
+      
+        p {
+          padding: 4px;
+        }
+      
+      }
+    
+    }
+    
   }
-  h2 {
-    margin-bottom: 56px;
-  }
-}
-#work {
-  grid-template-areas: "card1 card2 card3" "card4 card5 card6";
-  justify-content: center;
-  gap: 24px;
-}
-nav:nth-child(1) {
-  grid-area: card1;
-}
-.card {
-  padding: 12px 12px 17px;
-  width: 330px;
-  height: 280px;
-  background-color: var(--gray-400-cor);
-  border-radius: 12px;
-  text-align: start;
-  img {
-    width: 306px;
-    height: 156px;
-    border-radius: 8px;
-  }
-  h3 {
-    padding: 4px;
-    margin-top: 20px;
-  }
-  p {
-    padding: 4px;
-  }
+
 }

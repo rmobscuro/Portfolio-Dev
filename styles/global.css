@@ -26,12 +26,14 @@
   --txt-md: 400 16px/140% var(--font-maven);
   --txt-sm: 400 14px/140% var(--font-maven);
 }
+
 body {
   font: var(--h2);
   color: var(--gray-100-cor);
   text-align: center;
   background-color: var(--gray-500-cor);
 }
+
 .container {
   max-width: 1366px;
   padding-inline: 163px;
