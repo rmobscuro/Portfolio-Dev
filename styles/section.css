@@ -1,51 +1,62 @@
 #sec1 {
-  padding: 72px 120px 144px 120px;
+  padding: 72px 120px 144px;
   justify-items: center;
 
   #mywork {
     width: 1040px;
     gap: 56px;
-  
-    h4 {
-      margin-bottom: 8px;
-    }
-  
-    h2 {
-      margin-bottom: 56px;
-    }
-  
-    #work {
-      grid-template-columns: repeat(3, 1fr);
-      justify-content: center;
-      gap: 24px;
-      
-      .card {
-        padding: 12px 12px 17px;
-        width: 330px;
-        height: 280px;
-        background-color: var(--gray-400-cor);
-        border-radius: 12px;
-        text-align: start;
-      
-        img {
-          width: 306px;
-          height: 156px;
-          border-radius: 8px;
-        }
-      
-        h3 {
-          padding: 4px;
-          margin-top: 20px;
-        }
-      
-        p {
-          padding: 4px;
-        }
-      
+    
+    .card {
+      padding: 12px 12px 17px;
+      width: 330px;
+      height: 280px;
+      background-color: var(--gray-400-cor);
+      border-radius: 12px;
+      text-align: start;
+    
+      img {
+        width: 306px;
+        height: 156px;
+        border-radius: 8px;
+      }
+    
+      h3 {
+        padding: 4px;
+        margin-top: 20px;
+      }
+    
+      p {
+        padding: 4px;
       }
     
     }
-    
+        
   }
+  
+}
 
+#services {
+  padding: 88px 120px 120px;
+  justify-items: center;
+  background-color: var(--gray-600-cor);
+
+  .cards {
+  
+    border: 2px solid var(--gray-500-cor);
+    border-radius: 12px;
+    width: 280px;
+    padding: 20px;
+    text-align: left;
+  
+    img {
+      width: 48px;
+      aspect-ratio: 1/1;
+    }
+  
+    h3 {
+      margin: 20px auto 8px;
+    }
+  
+  }
+  
 }
