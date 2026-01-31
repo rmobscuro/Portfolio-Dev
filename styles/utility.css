@@ -4,16 +4,19 @@
   justify-content: center;
   gap: 24px;
 }
+
 .flex-j-a {
   display: flex;
   justify-content: center;
   align-items: center;
 }
-.flex-j {
-  display: flex;
-  justify-content: center;
-}
+
 .flex-a {
   display: flex;
   align-items: center;
+}
+
+.flex-c {
+  display: flex;
+  flex-direction: column;
 }

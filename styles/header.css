@@ -6,6 +6,7 @@
 #intro {
   max-width: 680px;
   margin-inline: auto;
+
   h1 {
     padding-top: 8px;
     padding-bottom: 20px;
@@ -42,6 +43,8 @@
   margin-top: 80px;
   font: var(--txt-md);
   color: var(--gray-200-cor);
+  display: flex;
+  justify-content: center;
   flex-wrap: wrap;
   align-content: center;
   gap: 16px;
@@ -54,6 +57,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
+
   img {
     height: 24px;
   }
@@ -61,6 +65,7 @@
 
 #caret {
   margin-top: 94px;
+  
   img {
     height: 32px;
   }

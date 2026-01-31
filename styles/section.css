@@ -65,18 +65,16 @@
 }
 
 #contact {
+  padding: 128px 120px 200px;
   background-image: url(../assets/images/Background_Contacts.png);
   background-repeat: no-repeat;
   background-size: cover;
-  height: 787px;
-  font: var(--txt-md); /**/
-  padding: 128px 120px 200px; /**/
-
+  
   #info-cont {
-    h2 {
-      margin: 8px auto;
-    }
+    gap: 8px;
+
     p {
+      font: var(--txt-md); 
       margin-bottom: 48px;
     }
 
@@ -85,11 +83,8 @@
 }
 
 #links {
-  max-width: 400px;
   margin-inline: auto;
-  /* padding-inline: 24px; */
-  display: flex;
-  flex-direction: column;
+  max-width: 400px;
   gap: 16px;
 
   .SocialButton {
@@ -97,26 +92,23 @@
     background-color: var(--gray-400-cor);
     border-radius: 8px;
     justify-content: space-between;
-    /* display: flex;
-    align-items: center; */
 
     span {
-      /* display: flex;
-      align-items: center; */
       gap: 12px;
     }
+
     &:hover {
       border: 1.5px solid var(--blue-cor);
+
       img {
         filter: invert(56%) sepia(25%) saturate(1368%) hue-rotate(165deg) brightness(91%) contrast(88%);
       }
     }
-  }
-  
-}
 
-a {
-  font: var(--txt-md);
-  font-weight: 500;
-  text-decoration: none;
+    p {
+      font: var(--txt-md);
+      color: var(--gray-200-cor);
+      font-weight: 500;
+    }
+  }
 }

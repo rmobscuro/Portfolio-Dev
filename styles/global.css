@@ -3,6 +3,7 @@
   padding: 0;
   box-sizing: border-box;
 }
+
 :root {
   --red-cor: #E3646E;
   --purple-cor: #BB72E9;
@@ -25,6 +26,11 @@
   --h4: 400 20px/120% var(--font-incons);
   --txt-md: 400 16px/140% var(--font-maven);
   --txt-sm: 400 14px/140% var(--font-maven);
+}
+
+.txt-200 {
+  font: var(--txt-md);
+  color: var(--gray-200-cor);
 }
 
 body {
@@ -75,4 +81,8 @@ header {
 
 .h2margin {
   margin: 8px auto 56px;
+}
+
+a {
+  text-decoration: none;
 }
